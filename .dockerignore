@@ -1,0 +1,23 @@
+# 不需要进入构建上下文的文件
+node_modules
+dist
+coverage
+.vitest
+.playwright
+e2e/screenshots
+e2e/test-results
+e2e/videos
+test-results
+*.log
+logs
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.vscode
+.idea
+.DS_Store
+tests
+# deploy 自身也不需要在 build 时被 nginx 拷进镜像
+deploy/nginx.conf
