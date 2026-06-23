@@ -1,0 +1,25 @@
+# Build / 运行时产物
+dist/
+*.tsbuildinfo
+node_modules/
+coverage/
+.vitest/
+.playwright/
+e2e/screenshots/
+e2e/test-results/
+e2e/videos/
+test-results/
+
+# Logs
+*.log
+logs/
+
+# 环境
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
